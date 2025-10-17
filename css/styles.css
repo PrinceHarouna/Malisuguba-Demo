@@ -1,0 +1,4 @@
+cat > css/styles.css <<'CSS'
+body { font-family: Arial, sans-serif; margin: 20px; }
+h1 { color: #222; }
+CSS
