@@ -1,0 +1,12 @@
+cat > .gitignore <<'TXT'
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / build
+node_modules/
+dist/
+
+# env
+.env
+TXT
